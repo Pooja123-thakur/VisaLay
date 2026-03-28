@@ -1,0 +1,709 @@
+{
+  "schengenVisaFree": [
+    "Albania","Andorra","Antigua and Barbuda","Argentina","Australia",
+    "Bahamas","Barbados","Bosnia and Herzegovina","Brazil","Brunei",
+    "Canada","Chile","Colombia","Costa Rica","Dominica","Dominican Republic",
+    "El Salvador","Fiji","Georgia","Grenada","Guatemala","Honduras",
+    "Israel","Jamaica","Japan","Kiribati","Kosovo","Malaysia","Marshall Islands",
+    "Mauritius","Mexico","Micronesia","Moldova","Monaco","Montenegro",
+    "New Zealand","Nicaragua","North Macedonia","Palau","Panama","Paraguay",
+    "Peru","Saint Kitts and Nevis","Saint Lucia","Saint Vincent and the Grenadines",
+    "Samoa","San Marino","Serbia","Seychelles","Singapore","Solomon Islands",
+    "South Korea","Taiwan","Timor-Leste","Tonga","Trinidad and Tobago",
+    "Tuvalu","Ukraine","United Arab Emirates","United Kingdom","United States",
+    "Uruguay","Vanuatu","Vatican City","Venezuela"
+  ],
+  "euEea": [
+    "Austria","Belgium","Bulgaria","Croatia","Cyprus","Czech Republic","Denmark",
+    "Estonia","Finland","France","Germany","Greece","Hungary","Iceland","Ireland",
+    "Italy","Latvia","Liechtenstein","Lithuania","Luxembourg","Malta","Netherlands",
+    "Norway","Poland","Portugal","Romania","Slovakia","Slovenia","Spain","Sweden","Switzerland"
+  ],
+  "consulates": {
+    "France": {
+      "United States": [
+        {"city":"New York","type":"Consulate General","lat":40.7752,"lng":-73.9628,"address":"934 Fifth Ave, New York, NY 10021","tel":"+1 212-606-3600","bookingUrl":"https://fr.tlscontact.com/","covers":["New York","New Jersey","Pennsylvania","Delaware","Maryland","Virginia","West Virginia","Washington D.C."],"coversLabel":"NY, NJ, PA, DE, MD, VA, WV, DC"},
+        {"city":"Los Angeles","type":"Consulate General","lat":34.0635,"lng":-118.3586,"address":"10990 Wilshire Blvd, Los Angeles, CA 90024","tel":"+1 310-235-3200","bookingUrl":"https://fr.tlscontact.com/","covers":["Arizona","Nevada"],"coversLabel":"CA (South), AZ, NV"},
+        {"city":"San Francisco","type":"Consulate General","lat":37.7906,"lng":-122.4128,"address":"88 Kearny St, San Francisco, CA 94108","tel":"+1 415-397-4330","bookingUrl":"https://fr.tlscontact.com/","covers":["California","Oregon","Washington","Idaho","Montana","Wyoming","Alaska","Hawaii"],"coversLabel":"CA (North), OR, WA, ID, MT, WY, AK, HI"},
+        {"city":"Chicago","type":"Consulate General","lat":41.8858,"lng":-87.6181,"address":"205 N Michigan Ave, Chicago, IL 60601","tel":"+1 312-327-5200","bookingUrl":"https://fr.tlscontact.com/","covers":["Illinois","Indiana","Ohio","Michigan","Wisconsin","Minnesota","Iowa","Missouri","North Dakota","South Dakota","Nebraska","Kansas"],"coversLabel":"IL, IN, OH, MI, WI, MN, IA, MO + Midwest"},
+        {"city":"Houston","type":"Consulate General","lat":29.7543,"lng":-95.3677,"address":"777 Post Oak Blvd, Houston, TX 77056","tel":"+1 713-572-2799","bookingUrl":"https://fr.tlscontact.com/","covers":["Texas","Oklahoma","Arkansas","Louisiana","Mississippi"],"coversLabel":"TX, OK, AR, LA, MS"},
+        {"city":"Miami","type":"Consulate General","lat":25.7751,"lng":-80.194,"address":"1395 Brickell Ave, Miami, FL 33131","tel":"+1 305-403-4150","bookingUrl":"https://fr.tlscontact.com/","covers":["Florida","Puerto Rico","US Virgin Islands"],"coversLabel":"FL, Puerto Rico, US VI"},
+        {"city":"Atlanta","type":"Consulate General","lat":33.749,"lng":-84.388,"address":"285 Peachtree Center Ave NE, Atlanta, GA 30303","tel":"+1 404-495-1660","bookingUrl":"https://fr.tlscontact.com/","covers":["Georgia","South Carolina","North Carolina","Tennessee","Alabama"],"coversLabel":"GA, SC, NC, TN, AL"},
+        {"city":"Boston","type":"Consulate General","lat":42.3601,"lng":-71.0589,"address":"Park Square Building, Boston, MA 02116","tel":"+1 617-542-7374","bookingUrl":"https://fr.tlscontact.com/","covers":["Massachusetts","Connecticut","Rhode Island","Vermont","New Hampshire","Maine"],"coversLabel":"MA, CT, RI, VT, NH, ME"}
+      ],
+      "India": [
+        {"city":"New Delhi","type":"Embassy / Consular Section","lat":28.5965,"lng":77.1889,"address":"2/50E Shantipath, Chanakyapuri, New Delhi 110021","tel":"+91 11 4319 6100","bookingUrl":"https://fr.tlscontact.com/","covers":["Delhi","Punjab","Haryana","Himachal Pradesh","Uttarakhand","Rajasthan","Jammu and Kashmir","Ladakh","Chandigarh","Uttar Pradesh"],"coversLabel":"Delhi, Punjab, Haryana, HP, UK, RJ, J&K, Chandigarh, UP"},
+        {"city":"Mumbai","type":"Consulate General","lat":19.0618,"lng":72.8654,"address":"Wockhardt Towers, BKC, Mumbai 400051","tel":"+91 22 6619 6100","bookingUrl":"https://fr.tlscontact.com/","covers":["Maharashtra","Goa","Gujarat","Madhya Pradesh","Chhattisgarh","Dadra and Nagar Haveli"],"coversLabel":"Maharashtra, Goa, Gujarat, MP, CG"},
+        {"city":"Bangalore","type":"Consulate General","lat":12.9767,"lng":77.5713,"address":"Prestige Obelisk, 3 Kasturba Rd, Bengaluru 560001","tel":"+91 80 4123 5200","bookingUrl":"https://fr.tlscontact.com/","covers":["Karnataka","Andhra Pradesh","Telangana"],"coversLabel":"Karnataka, AP, Telangana"},
+        {"city":"Chennai","type":"Consulate General","lat":13.0524,"lng":80.2494,"address":"75 Dr Radhakrishnan Salai, Chennai 600004","tel":"+91 44 4024 5444","bookingUrl":"https://fr.tlscontact.com/","covers":["Tamil Nadu","Kerala","Puducherry"],"coversLabel":"Tamil Nadu, Kerala, Puducherry"},
+        {"city":"Kolkata","type":"Consulate General","lat":22.5488,"lng":88.3308,"address":"26 Park Mansions, Park Street, Kolkata 700016","tel":"+91 33 4001 9800","bookingUrl":"https://fr.tlscontact.com/","covers":["West Bengal","Odisha","Assam","Bihar","Jharkhand","Manipur","Meghalaya","Mizoram","Nagaland","Tripura","Arunachal Pradesh","Sikkim"],"coversLabel":"West Bengal, Odisha, Assam + NE States"}
+      ],
+      "United Arab Emirates": [
+        {"city":"Abu Dhabi","type":"Embassy","lat":24.4539,"lng":54.3773,"address":"PO Box 4014, Abu Dhabi","tel":"+971 2 613 1100","bookingUrl":"https://ae.tlscontact.com/","covers":["Abu Dhabi","Al Ain"],"coversLabel":"Abu Dhabi Emirate"},
+        {"city":"Dubai","type":"Consulate General","lat":25.2048,"lng":55.2708,"address":"Jumeirah Rd, near Satwa Roundabout, Dubai","tel":"+971 4 408 4900","bookingUrl":"https://ae.tlscontact.com/","covers":["Dubai","Sharjah","Ajman","Umm Al-Quwain","Ras Al Khaimah","Fujairah"],"coversLabel":"Dubai, Sharjah, Ajman, RAK, Fujairah"}
+      ],
+      "United Kingdom": [
+        {"city":"London","type":"Embassy / Consular Section","lat":51.4952,"lng":-0.1762,"address":"21 Cromwell Road, London SW7 2EN","tel":"+44 20 7073 1200","bookingUrl":"https://fr.tlscontact.com/","covers":["England","Scotland","Wales","Northern Ireland"],"coversLabel":"England, Scotland, Wales, Northern Ireland"}
+      ],
+      "Canada": [
+        {"city":"Ottawa","type":"Embassy / Consular Section","lat":45.4291,"lng":-75.6911,"address":"42 Sussex Drive, Ottawa, ON K1M 2C9","tel":"+1 613-789-1795","bookingUrl":"https://fr.tlscontact.com/","covers":["Ontario","Quebec","New Brunswick","Nova Scotia","Prince Edward Island","Newfoundland and Labrador"],"coversLabel":"Ontario, Quebec, Atlantic Provinces"},
+        {"city":"Montreal","type":"Consulate General","lat":45.5017,"lng":-73.5667,"address":"1501 McGill College Ave, Montréal, QC H3A 3M8","tel":"+1 514-878-4385","bookingUrl":"https://fr.tlscontact.com/","covers":["Quebec"],"coversLabel":"Quebec"},
+        {"city":"Vancouver","type":"Consulate General","lat":49.2827,"lng":-123.1207,"address":"1130 W Pender St, Vancouver, BC V6E 4A4","tel":"+1 604-681-2301","bookingUrl":"https://fr.tlscontact.com/","covers":["British Columbia","Alberta","Saskatchewan","Manitoba","Yukon","Northwest Territories","Nunavut"],"coversLabel":"BC, Alberta, Saskatchewan, Manitoba + Territories"}
+      ],
+      "Australia": [
+        {"city":"Sydney","type":"Consulate General","lat":-33.8688,"lng":151.2093,"address":"Level 26, 31 Market St, Sydney NSW 2000","tel":"+61 2 9268 2400","bookingUrl":"https://au.tlscontact.com/","covers":["New South Wales","Queensland","Australian Capital Territory"],"coversLabel":"NSW, QLD, ACT"},
+        {"city":"Melbourne","type":"Consulate General","lat":-37.8136,"lng":144.9631,"address":"Level 14, 553 St Kilda Rd, Melbourne VIC 3004","tel":"+61 3 9690 9111","bookingUrl":"https://au.tlscontact.com/","covers":["Victoria","Tasmania","South Australia"],"coversLabel":"VIC, TAS, SA"},
+        {"city":"Perth","type":"Consulate","lat":-31.9505,"lng":115.8605,"address":"1 William St, Perth WA 6000","tel":"+61 8 9321 3311","bookingUrl":"https://au.tlscontact.com/","covers":["Western Australia","Northern Territory"],"coversLabel":"WA, NT"}
+      ],
+      "China": [
+        {"city":"Beijing","type":"Embassy","lat":39.9380,"lng":116.4603,"address":"3 Sanlitun Dongsanjie, Chaoyang District, Beijing 100600","tel":"+86 10 8532 8080","bookingUrl":"https://cn.tlscontact.com/","covers":["Beijing","Tianjin","Hebei","Shanxi","Inner Mongolia","Liaoning","Jilin","Heilongjiang","Shandong","Henan","Shanxi","Gansu","Qinghai","Ningxia","Xinjiang","Tibet"],"coversLabel":"Beijing + North/Northeast/Northwest China"},
+        {"city":"Shanghai","type":"Consulate General","lat":31.1975,"lng":121.4326,"address":"2 Jiali Alley, Wanshan Rd, Changning, Shanghai 200336","tel":"+86 21 6208 5200","bookingUrl":"https://cn.tlscontact.com/","covers":["Shanghai","Jiangsu","Zhejiang","Anhui"],"coversLabel":"Shanghai, Jiangsu, Zhejiang, Anhui"},
+        {"city":"Guangzhou","type":"Consulate General","lat":23.1460,"lng":113.3330,"address":"8F China Hotel Office Tower, Liu Hua Rd, Guangzhou","tel":"+86 20 8330 1000","bookingUrl":"https://cn.tlscontact.com/","covers":["Guangdong","Fujian","Hainan","Guangxi","Jiangxi","Hunan","Hubei","Hong Kong SAR","Macao SAR"],"coversLabel":"Guangdong, Fujian, HK, Macau + South China"},
+        {"city":"Chengdu","type":"Consulate General","lat":30.6595,"lng":104.0659,"address":"No. 5, Section 4, Renmin S Rd, Chengdu 610041","tel":"+86 28 8666 4661","bookingUrl":"https://cn.tlscontact.com/","covers":["Sichuan","Chongqing","Yunnan","Guizhou"],"coversLabel":"Sichuan, Chongqing, Yunnan, Guizhou"}
+      ],
+      "Pakistan": [
+        {"city":"Islamabad","type":"Embassy","lat":33.6938,"lng":73.0651,"address":"Diplomatic Enclave, G-5, Islamabad","tel":"+92 51 201 5000","bookingUrl":"https://pk.tlscontact.com/","covers":["Islamabad Capital Territory","Punjab","Khyber Pakhtunkhwa","Azad Kashmir","Gilgit-Baltistan"],"coversLabel":"Islamabad, Punjab, KPK, AJK"},
+        {"city":"Karachi","type":"Consulate General","lat":24.8418,"lng":67.0297,"address":"115 Clifton, Karachi 75600","tel":"+92 21 3587 9002","bookingUrl":"https://pk.tlscontact.com/","covers":["Sindh","Balochistan"],"coversLabel":"Sindh, Balochistan"}
+      ],
+      "Bangladesh": [
+        {"city":"Dhaka","type":"Embassy","lat":23.7946,"lng":90.4031,"address":"Road 108, House 18, Gulshan-2, Dhaka 1212","tel":"+880 2 8881790","bookingUrl":"https://bd.tlscontact.com/","covers":["Dhaka","Chittagong","Rajshahi","Khulna","Barisal","Sylhet","Rangpur","Mymensingh"],"coversLabel":"All Bangladesh"}
+      ],
+      "Saudi Arabia": [
+        {"city":"Riyadh","type":"Embassy","lat":24.6912,"lng":46.6944,"address":"Diplomatic Quarter, Riyadh 11544","tel":"+966 11 488 1255","bookingUrl":"https://sa.tlscontact.com/","covers":["Riyadh","Qassim","Medina","Ha'il","Tabuk","Najran","Al-Bahah","Al-Jawf","Northern Borders"],"coversLabel":"Riyadh + Central/North Saudi Arabia"},
+        {"city":"Jeddah","type":"Consulate General","lat":21.5433,"lng":39.1729,"address":"Al-Rawdah District, Jeddah 21451","tel":"+966 12 641 3720","bookingUrl":"https://sa.tlscontact.com/","covers":["Mecca","Asir","Jizan"],"coversLabel":"Mecca, Asir, Jizan"}
+      ],
+      "Nigeria": [
+        {"city":"Lagos","type":"Consulate General","lat":6.4481,"lng":3.3958,"address":"1 Oyinkan Abayomi Drive, Ikoyi, Lagos","tel":"+234 1 450 9140","bookingUrl":"https://ng.tlscontact.com/","covers":["Lagos","Ogun","Oyo","Ondo","Ekiti","Osun","Kwara","Kogi","Edo","Delta","Anambra","Imo","Enugu","Ebonyi","Cross River","Bayelsa","Rivers","Akwa Ibom","Abia"],"coversLabel":"Lagos + Southwest, South-South, Southeast"},
+        {"city":"Abuja","type":"Embassy","lat":9.0765,"lng":7.3986,"address":"Plot 1470, Olusegun Obasanjo Way, Abuja","tel":"+234 9 461 0200","bookingUrl":"https://ng.tlscontact.com/","covers":["FCT Abuja","Kano","Katsina","Kebbi","Sokoto","Zamfara","Borno","Bauchi","Jigawa","Kaduna","Niger","Plateau","Nassarawa","Benue","Taraba","Adamawa","Gombe","Yobe"],"coversLabel":"Abuja + North Nigeria"}
+      ],
+      "South Africa": [
+        {"city":"Pretoria","type":"Embassy","lat":-25.7699,"lng":28.2293,"address":"250 Melk St, New Muckleneuk, Pretoria 0181","tel":"+27 12 425 1600","bookingUrl":"https://za.tlscontact.com/","covers":["Gauteng","Limpopo","Mpumalanga","North West","Free State","Northern Cape","KwaZulu-Natal"],"coversLabel":"Gauteng, Limpopo, NW, FS, NC, KZN"},
+        {"city":"Cape Town","type":"Consulate General","lat":-33.9249,"lng":18.4241,"address":"78 Queen Victoria St, Cape Town 8000","tel":"+27 21 423 1575","bookingUrl":"https://za.tlscontact.com/","covers":["Western Cape","Eastern Cape"],"coversLabel":"Western Cape, Eastern Cape"}
+      ],
+      "Turkey": [
+        {"city":"Ankara","type":"Embassy","lat":39.9135,"lng":32.8597,"address":"Paris Caddesi No. 70, Kavaklidere, Ankara 06680","tel":"+90 312 455 4545","bookingUrl":"https://tr.tlscontact.com/","covers":["Ankara","Central Anatolia","Eastern Anatolia","Southeastern Turkey"],"coversLabel":"Ankara + Central/East Turkey"},
+        {"city":"Istanbul","type":"Consulate General","lat":41.0482,"lng":28.9932,"address":"Büyükdere Cad. No.12, Levent, Istanbul 34330","tel":"+90 212 334 8730","bookingUrl":"https://tr.tlscontact.com/","covers":["Istanbul","Bursa","Izmir","Antalya","Konya","Adana","Mersin","Trabzon","Other Provinces"],"coversLabel":"Istanbul + Western/Coastal Turkey"}
+      ],
+      "Kenya": [
+        {"city":"Nairobi","type":"Embassy","lat":-1.2683,"lng":36.8121,"address":"Barclays Plaza, Loita St, Nairobi","tel":"+254 20 277 8000","bookingUrl":"https://ke.tlscontact.com/","covers":[],"coversLabel":"All Kenya & East Africa"}
+      ],
+      "Ghana": [
+        {"city":"Accra","type":"Embassy","lat":5.5717,"lng":-0.1969,"address":"Blvd du Maréchal Leclerc, Cantonment, Accra","tel":"+233 30 277 4480","bookingUrl":"https://gh.tlscontact.com/","covers":[],"coversLabel":"All Ghana & West Africa"}
+      ],
+      "Egypt": [
+        {"city":"Cairo","type":"Embassy","lat":30.0617,"lng":31.2208,"address":"29 Guizeh St, Giza, Cairo","tel":"+20 2 3567 2000","bookingUrl":"https://eg.tlscontact.com/","covers":[],"coversLabel":"All Egypt"}
+      ],
+      "Philippines": [
+        {"city":"Manila","type":"Embassy","lat":14.5547,"lng":121.0244,"address":"16F Pacific Star Building, Sen. Gil Puyat Ave, Makati","tel":"+63 2 8857 6900","bookingUrl":"https://ph.tlscontact.com/","covers":[],"coversLabel":"All Philippines"}
+      ],
+      "Indonesia": [
+        {"city":"Jakarta","type":"Embassy","lat":-6.1869,"lng":106.8326,"address":"Jl. M.H. Thamrin 20, Jakarta 10350","tel":"+62 21 2355 7600","bookingUrl":"https://id.tlscontact.com/","covers":[],"coversLabel":"All Indonesia"}
+      ],
+      "Vietnam": [
+        {"city":"Hanoi","type":"Embassy","lat":21.0318,"lng":105.8392,"address":"49 Ba Trieu St, Hoan Kiem District, Hanoi","tel":"+84 24 3944 5700","bookingUrl":"https://vn.tlscontact.com/","covers":[],"coversLabel":"Vietnam (apply at nearest office)"}
+      ],
+      "Thailand": [
+        {"city":"Bangkok","type":"Embassy","lat":13.7267,"lng":100.5438,"address":"35 Wireless Rd (Witthayu), Lumpini, Bangkok 10330","tel":"+66 2 657 5100","bookingUrl":"https://th.tlscontact.com/","covers":[],"coversLabel":"All Thailand"}
+      ],
+      "Brazil": [
+        {"city":"Brasília","type":"Embassy","lat":-15.7801,"lng":-47.9292,"address":"SES, Av. das Nações, Lote 4, Brasília - DF","tel":"+55 61 3222 0700","bookingUrl":"https://br.tlscontact.com/","covers":[],"coversLabel":"All Brazil (embassy)"},
+        {"city":"São Paulo","type":"Consulate General","lat":-23.5505,"lng":-46.6333,"address":"Av. Paulista 1842, 18º Andar, São Paulo SP","tel":"+55 11 3371 5400","bookingUrl":"https://br.tlscontact.com/","covers":[],"coversLabel":"São Paulo state + South Brazil"}
+      ],
+      "Mexico": [
+        {"city":"Mexico City","type":"Embassy","lat":19.4326,"lng":-99.1332,"address":"Campos Elíseos 339, Polanco, Mexico City 11560","tel":"+52 55 9171 9700","bookingUrl":"https://mx.tlscontact.com/","covers":[],"coversLabel":"All Mexico"}
+      ],
+      "Singapore": [
+        {"city":"Singapore","type":"Embassy","lat":1.3051,"lng":103.8316,"address":"101-103 Cluny Park Rd, Singapore 259595","tel":"+65 6880 7800","bookingUrl":"https://sg.tlscontact.com/","covers":[],"coversLabel":"Singapore & Surrounding Region"}
+      ],
+      "Malaysia": [
+        {"city":"Kuala Lumpur","type":"Embassy","lat":3.1542,"lng":101.7090,"address":"196 Jalan Ampang, Kuala Lumpur 50450","tel":"+60 3 2053 5500","bookingUrl":"https://my.tlscontact.com/","covers":[],"coversLabel":"All Malaysia"}
+      ],
+      "Japan": [
+        {"city":"Tokyo","type":"Embassy","lat":35.6405,"lng":139.7259,"address":"4-11-44 Minami-Azabu, Minato-ku, Tokyo 106-8514","tel":"+81 3 5798 6000","bookingUrl":"https://jp.tlscontact.com/","covers":[],"coversLabel":"All Japan"}
+      ],
+      "South Korea": [
+        {"city":"Seoul","type":"Embassy","lat":37.5384,"lng":126.9654,"address":"30 Hap-dong, Seodaemun-gu, Seoul 03732","tel":"+82 2 3149 4300","bookingUrl":"https://kr.tlscontact.com/","covers":[],"coversLabel":"All South Korea"}
+      ],
+      "Morocco": [
+        {"city":"Rabat","type":"Embassy","lat":34.0174,"lng":-6.8428,"address":"3 Rue Sahnoun, Agdal, Rabat 10100","tel":"+212 5 377 8922","bookingUrl":"https://ma.tlscontact.com/","covers":[],"coversLabel":"Rabat, Casablanca + North Morocco"},
+        {"city":"Casablanca","type":"Consulate General","lat":33.5892,"lng":-7.6033,"address":"Rond-Point Hassan II, Casablanca","tel":"+212 5 222 2800","bookingUrl":"https://ma.tlscontact.com/","covers":[],"coversLabel":"Casablanca + South Morocco"}
+      ],
+      "Sri Lanka": [
+        {"city":"Colombo","type":"Embassy","lat":6.9108,"lng":79.8555,"address":"89 Rosmead Place, Colombo 07","tel":"+94 11 269 8815","bookingUrl":"https://lk.tlscontact.com/","covers":[],"coversLabel":"All Sri Lanka"}
+      ],
+      "Nepal": [
+        {"city":"Kathmandu","type":"Embassy","lat":27.7293,"lng":85.3147,"address":"Lazimpat, Kathmandu 44600","tel":"+977 1 441 2332","bookingUrl":"https://np.tlscontact.com/","covers":[],"coversLabel":"All Nepal"}
+      ],
+      "Qatar": [
+        {"city":"Doha","type":"Embassy","lat":25.2854,"lng":51.5310,"address":"Al Luqta St, Diplomatic Area, Doha","tel":"+974 4483 9700","bookingUrl":"https://qa.tlscontact.com/","covers":[],"coversLabel":"All Qatar"}
+      ],
+      "Kuwait": [
+        {"city":"Kuwait City","type":"Embassy","lat":29.3759,"lng":47.9774,"address":"Block 1, Istiqlal St, Kuwait City","tel":"+965 2257 1061","bookingUrl":"https://kw.tlscontact.com/","covers":[],"coversLabel":"All Kuwait"}
+      ]
+    },
+    "Germany": {
+      "United States": [
+        {"city":"New York","type":"Consulate General","lat":40.7484,"lng":-73.9967,"address":"871 United Nations Plaza, New York, NY 10017","tel":"+1 212-610-9700","bookingUrl":"https://new-york.diplo.de/","covers":["New York","New Jersey","Connecticut","Rhode Island","Massachusetts","Vermont","New Hampshire","Maine","Pennsylvania","Delaware"],"coversLabel":"NY, NJ, CT, MA, RI, VT, NH, ME, PA, DE"},
+        {"city":"Washington DC","type":"Embassy","lat":38.9173,"lng":-77.053,"address":"4645 Reservoir Rd NW, Washington, DC 20007","tel":"+1 202-298-4000","bookingUrl":"https://washington.diplo.de/","covers":["Washington D.C.","Maryland","Virginia","West Virginia"],"coversLabel":"DC, MD, VA, WV"},
+        {"city":"Chicago","type":"Consulate General","lat":41.8858,"lng":-87.6181,"address":"676 N Michigan Ave, Chicago, IL 60611","tel":"+1 312-202-0480","bookingUrl":"https://chicago.diplo.de/","covers":["Illinois","Indiana","Ohio","Michigan","Wisconsin","Minnesota","Iowa","Missouri","North Dakota","South Dakota","Nebraska","Kansas","Kentucky"],"coversLabel":"IL, IN, OH, MI, WI, MN, IA, MO + Midwest"},
+        {"city":"Houston","type":"Consulate General","lat":29.7543,"lng":-95.3677,"address":"1330 Post Oak Blvd, Houston, TX 77056","tel":"+1 713-627-7770","bookingUrl":"https://houston.diplo.de/","covers":["Texas","Oklahoma","Arkansas","Louisiana","Mississippi"],"coversLabel":"TX, OK, AR, LA, MS"},
+        {"city":"Atlanta","type":"Consulate General","lat":33.749,"lng":-84.388,"address":"3520 Piedmont Rd NE, Atlanta, GA 30305","tel":"+1 404-659-4760","bookingUrl":"https://atlanta.diplo.de/","covers":["Georgia","Florida","South Carolina","North Carolina","Tennessee","Alabama"],"coversLabel":"GA, FL, SC, NC, TN, AL"},
+        {"city":"Los Angeles","type":"Consulate General","lat":34.0635,"lng":-118.3586,"address":"6222 Wilshire Blvd, Los Angeles, CA 90048","tel":"+1 323-930-2703","bookingUrl":"https://losangeles.diplo.de/","covers":["Arizona","Nevada","Hawaii"],"coversLabel":"CA (South), AZ, NV, HI"},
+        {"city":"San Francisco","type":"Consulate General","lat":37.7906,"lng":-122.4128,"address":"1960 Jackson St, San Francisco, CA 94109","tel":"+1 415-775-1061","bookingUrl":"https://san-francisco.diplo.de/","covers":["California","Oregon","Washington","Idaho","Montana","Wyoming","Alaska","Utah","Colorado","New Mexico"],"coversLabel":"CA (North), OR, WA, ID, MT, WY, AK, UT, CO, NM"}
+      ],
+      "India": [
+        {"city":"New Delhi","type":"Embassy","lat":28.5979,"lng":77.1713,"address":"6/50G Shantipath, Chanakyapuri, New Delhi 110021","tel":"+91 11 4419 9199","bookingUrl":"https://india.diplo.de/","covers":["Delhi","Punjab","Haryana","Himachal Pradesh","Uttarakhand","Rajasthan","Jammu and Kashmir","Ladakh","Chandigarh"],"coversLabel":"Delhi, Punjab, Haryana, HP, UK, RJ, J&K"},
+        {"city":"Mumbai","type":"Consulate General","lat":18.9220,"lng":72.8347,"address":"10F Hoechst House, Nariman Point, Mumbai 400021","tel":"+91 22 2283 2422","bookingUrl":"https://india.diplo.de/","covers":["Maharashtra","Goa","Gujarat","Madhya Pradesh","Chhattisgarh"],"coversLabel":"Maharashtra, Goa, Gujarat, MP, CG"},
+        {"city":"Bangalore","type":"Consulate General","lat":12.9737,"lng":77.5929,"address":"Prestige Nebula, 9 Cubbon Rd, Bengaluru 560001","tel":"+91 80 2558 7979","bookingUrl":"https://india.diplo.de/","covers":["Karnataka","Andhra Pradesh","Telangana"],"coversLabel":"Karnataka, AP, Telangana"},
+        {"city":"Chennai","type":"Consulate General","lat":13.0473,"lng":80.2481,"address":"9 Boat Club Rd, R.A. Puram, Chennai 600028","tel":"+91 44 2811 2381","bookingUrl":"https://india.diplo.de/","covers":["Tamil Nadu","Kerala","Puducherry"],"coversLabel":"Tamil Nadu, Kerala, Puducherry"},
+        {"city":"Kolkata","type":"Consulate General","lat":22.5192,"lng":88.3400,"address":"1 Hastings Park Road, Alipore, Kolkata 700027","tel":"+91 33 4047 3000","bookingUrl":"https://india.diplo.de/","covers":["West Bengal","Odisha","Assam","Bihar","Jharkhand","NE States"],"coversLabel":"West Bengal, Odisha, Bihar + NE States"}
+      ],
+      "United Arab Emirates": [
+        {"city":"Abu Dhabi","type":"Embassy","lat":24.4710,"lng":54.3643,"address":"PO Box 2591, Abu Dhabi","tel":"+971 2 644 4693","bookingUrl":"https://www.germany.info/","covers":["Abu Dhabi","Al Ain"],"coversLabel":"Abu Dhabi Emirate"},
+        {"city":"Dubai","type":"Consulate General","lat":25.2276,"lng":55.2962,"address":"German Consulate General, Dubai Business Bay","tel":"+971 4 397 2333","bookingUrl":"https://www.germany.info/","covers":["Dubai","Sharjah","Ajman","Umm Al-Quwain","Ras Al Khaimah","Fujairah"],"coversLabel":"Dubai, Sharjah, Ajman, RAK, Fujairah"}
+      ],
+      "United Kingdom": [
+        {"city":"London","type":"Embassy","lat":51.4994,"lng":-0.1549,"address":"23 Belgrave Square, London SW1X 8PZ","tel":"+44 20 7824 1300","bookingUrl":"https://uk.diplo.de/","covers":["England","Wales","Northern Ireland"],"coversLabel":"England, Wales, NI"},
+        {"city":"Edinburgh","type":"Consulate General","lat":55.9533,"lng":-3.1883,"address":"16 Eglinton Crescent, Edinburgh EH12 5DG","tel":"+44 131 337 2323","bookingUrl":"https://uk.diplo.de/","covers":["Scotland"],"coversLabel":"Scotland"}
+      ],
+      "Canada": [
+        {"city":"Ottawa","type":"Embassy","lat":45.4215,"lng":-75.6927,"address":"1 Waverley Street, Ottawa ON K2P 0T8","tel":"+1 613-232-1101","bookingUrl":"https://kanada.diplo.de/","covers":["Ontario","Manitoba","Saskatchewan","New Brunswick","Nova Scotia","Prince Edward Island","Newfoundland and Labrador","Northwest Territories","Nunavut"],"coversLabel":"Ontario + East & Central Canada"},
+        {"city":"Toronto","type":"Consulate General","lat":43.6532,"lng":-79.3832,"address":"2 Bloor St East, Suite 1410, Toronto ON M4W 1A8","tel":"+1 416-925-2813","bookingUrl":"https://kanada.diplo.de/","covers":["Ontario"],"coversLabel":"Ontario"},
+        {"city":"Vancouver","type":"Consulate General","lat":49.2827,"lng":-123.1207,"address":"Suite 704, 999 Canada Place, Vancouver BC V6C 3E1","tel":"+1 604-684-8377","bookingUrl":"https://kanada.diplo.de/","covers":["British Columbia","Alberta","Yukon"],"coversLabel":"BC, Alberta, Yukon"}
+      ],
+      "Australia": [
+        {"city":"Canberra","type":"Embassy","lat":-35.3081,"lng":149.1243,"address":"119 Empire Circuit, Yarralumla, ACT 2600","tel":"+61 2 6270 1911","bookingUrl":"https://australien.diplo.de/","covers":["Australian Capital Territory","New South Wales","Queensland","Northern Territory"],"coversLabel":"ACT, NSW, QLD, NT"},
+        {"city":"Sydney","type":"Consulate General","lat":-33.8688,"lng":151.2093,"address":"Level 13, 100 William St, Sydney NSW 2000","tel":"+61 2 9328 7733","bookingUrl":"https://australien.diplo.de/","covers":["New South Wales","Queensland"],"coversLabel":"NSW, QLD"},
+        {"city":"Melbourne","type":"Consulate General","lat":-37.8136,"lng":144.9631,"address":"Level 25, 360 Collins St, Melbourne VIC 3000","tel":"+61 3 9642 0181","bookingUrl":"https://australien.diplo.de/","covers":["Victoria","Tasmania","South Australia","Western Australia"],"coversLabel":"VIC, TAS, SA, WA"}
+      ],
+      "China": [
+        {"city":"Beijing","type":"Embassy","lat":39.9502,"lng":116.4737,"address":"17 Dongzhimenwai Dajie, Chaoyang District, Beijing 100600","tel":"+86 10 8532 9000","bookingUrl":"https://china.diplo.de/","covers":["Beijing","Tianjin","Hebei","Shanxi","Inner Mongolia","Liaoning","Jilin","Heilongjiang","Shandong","Henan"],"coversLabel":"Beijing + North/Northeast China"},
+        {"city":"Shanghai","type":"Consulate General","lat":31.2097,"lng":121.4589,"address":"181 Yongfu Lu, Shanghai 200031","tel":"+86 21 3401 0106","bookingUrl":"https://china.diplo.de/","covers":["Shanghai","Jiangsu","Zhejiang","Anhui","Jiangxi","Fujian"],"coversLabel":"Shanghai + East China"},
+        {"city":"Guangzhou","type":"Consulate General","lat":23.1400,"lng":113.3020,"address":"19F Teem Tower, 208 Tianhe Rd, Guangzhou","tel":"+86 20 8565 1088","bookingUrl":"https://china.diplo.de/","covers":["Guangdong","Hainan","Guangxi","Hong Kong SAR","Macao SAR"],"coversLabel":"Guangdong, Hainan, Guangxi, HK, Macau"},
+        {"city":"Chengdu","type":"Consulate General","lat":30.5728,"lng":104.0668,"address":"No.3 Zongfu Rd, Jinjiang District, Chengdu 610016","tel":"+86 28 8526 7069","bookingUrl":"https://china.diplo.de/","covers":["Sichuan","Chongqing","Yunnan","Guizhou","Tibet","Qinghai","Gansu","Ningxia","Xinjiang","Shaanxi"],"coversLabel":"Sichuan, CQ, Yunnan + West/Southwest China"}
+      ],
+      "Pakistan": [
+        {"city":"Islamabad","type":"Embassy","lat":33.6941,"lng":73.0617,"address":"Diplomatic Enclave, Ramna 5, Islamabad 44000","tel":"+92 51 208 0174","bookingUrl":"https://pakistan.diplo.de/","covers":["Islamabad Capital Territory","Punjab","Khyber Pakhtunkhwa","Azad Kashmir","Gilgit-Baltistan"],"coversLabel":"Islamabad, Punjab, KPK, AJK"},
+        {"city":"Karachi","type":"Consulate General","lat":24.8145,"lng":67.0333,"address":"Khayaban-e-Roomi 8, Clifton, Karachi 75600","tel":"+92 21 3530 0516","bookingUrl":"https://pakistan.diplo.de/","covers":["Sindh","Balochistan"],"coversLabel":"Sindh, Balochistan"}
+      ],
+      "Bangladesh": [
+        {"city":"Dhaka","type":"Embassy","lat":23.7984,"lng":90.4115,"address":"Road 24, House 1, Baridhara, Dhaka 1212","tel":"+880 2 885 3521","bookingUrl":"https://dhaka.diplo.de/","covers":[],"coversLabel":"All Bangladesh"}
+      ],
+      "Saudi Arabia": [
+        {"city":"Riyadh","type":"Embassy","lat":24.6866,"lng":46.7201,"address":"PO Box 94001, Riyadh 11693","tel":"+966 11 488 0700","bookingUrl":"https://saudi-arabien.diplo.de/","covers":[],"coversLabel":"All Saudi Arabia (embassy)"},
+        {"city":"Jeddah","type":"Consulate General","lat":21.5651,"lng":39.1767,"address":"Al-Hamra District, Jeddah","tel":"+966 12 667 1000","bookingUrl":"https://saudi-arabien.diplo.de/","covers":["Mecca","Asir","Jizan"],"coversLabel":"Jeddah, Mecca, Asir, Jizan"}
+      ],
+      "Nigeria": [
+        {"city":"Abuja","type":"Embassy","lat":9.0491,"lng":7.4884,"address":"9 Terrace Hill Crescent, Asokoro, Abuja","tel":"+234 9 461 9800","bookingUrl":"https://nigeria.diplo.de/","covers":[],"coversLabel":"All Nigeria"},
+        {"city":"Lagos","type":"Consulate General","lat":6.4295,"lng":3.4374,"address":"Walter Carrington Crescent, Victoria Island, Lagos","tel":"+234 1 277 2100","bookingUrl":"https://nigeria.diplo.de/","covers":[],"coversLabel":"Lagos + Southwest Nigeria"}
+      ],
+      "South Africa": [
+        {"city":"Pretoria","type":"Embassy","lat":-25.7531,"lng":28.2372,"address":"180 Blackwood Street, Arcadia, Pretoria 0083","tel":"+27 12 427 8900","bookingUrl":"https://southafrica.diplo.de/","covers":["Gauteng","Limpopo","Mpumalanga","North West","Free State","KwaZulu-Natal","Northern Cape"],"coversLabel":"Gauteng, Limpopo, KZN + North SA"},
+        {"city":"Cape Town","type":"Consulate General","lat":-33.9189,"lng":18.4233,"address":"2nd Floor, Mutual Square, Cape Town 8000","tel":"+27 21 405 3000","bookingUrl":"https://southafrica.diplo.de/","covers":["Western Cape","Eastern Cape"],"coversLabel":"Western Cape, Eastern Cape"}
+      ],
+      "Turkey": [
+        {"city":"Ankara","type":"Embassy","lat":39.9028,"lng":32.8655,"address":"Atatürk Bulvarı No.114, Kavaklidere, Ankara 06680","tel":"+90 312 455 5100","bookingUrl":"https://tuerkei.diplo.de/","covers":["Ankara","Central Anatolia regions"],"coversLabel":"Ankara + Central/East Turkey"},
+        {"city":"Istanbul","type":"Consulate General","lat":41.0322,"lng":28.9764,"address":"Inönü Cad.16-18, Taksim, Istanbul 34437","tel":"+90 212 334 6100","bookingUrl":"https://tuerkei.diplo.de/","covers":["Istanbul","Bursa","Izmir","Antalya","Other Provinces"],"coversLabel":"Istanbul + Western/Coastal Turkey"}
+      ],
+      "Philippines": [
+        {"city":"Manila","type":"Embassy","lat":14.5561,"lng":121.0154,"address":"25F Tower 2, RCBC Plaza, Ayala Ave, Makati","tel":"+63 2 702 9000","bookingUrl":"https://manila.diplo.de/","covers":[],"coversLabel":"All Philippines"}
+      ],
+      "Indonesia": [
+        {"city":"Jakarta","type":"Embassy","lat":-6.2028,"lng":106.8212,"address":"Jl. M.H. Thamrin 1, Jakarta 10310","tel":"+62 21 3985 5000","bookingUrl":"https://jakarta.diplo.de/","covers":[],"coversLabel":"All Indonesia"}
+      ],
+      "Brazil": [
+        {"city":"Brasília","type":"Embassy","lat":-15.8101,"lng":-47.9106,"address":"SES Av. das Nações Lote 25, Brasília DF 70415-900","tel":"+55 61 3442 7280","bookingUrl":"https://brasilia.diplo.de/","covers":[],"coversLabel":"All Brazil (embassy)"},
+        {"city":"São Paulo","type":"Consulate General","lat":-23.5629,"lng":-46.6544,"address":"Rua Prof. Atilio Innocenti 110, Vila Nova Conceição, SP","tel":"+55 11 3094 2644","bookingUrl":"https://saopaulo.diplo.de/","covers":[],"coversLabel":"São Paulo + South Brazil"}
+      ],
+      "Mexico": [
+        {"city":"Mexico City","type":"Embassy","lat":19.4374,"lng":-99.1820,"address":"Horacio 1506, Col. Los Morales, Mexico City 11510","tel":"+52 55 5283 2200","bookingUrl":"https://mexiko-stadt.diplo.de/","covers":[],"coversLabel":"All Mexico"}
+      ],
+      "Singapore": [
+        {"city":"Singapore","type":"Embassy","lat":1.3243,"lng":103.8136,"address":"50 Raffles Place #29-10, Singapore 048623","tel":"+65 6533 6002","bookingUrl":"https://singapur.diplo.de/","covers":[],"coversLabel":"Singapore"}
+      ],
+      "Malaysia": [
+        {"city":"Kuala Lumpur","type":"Embassy","lat":3.1539,"lng":101.7036,"address":"3 Jalan U Thant, Kuala Lumpur 55000","tel":"+60 3 2170 9666","bookingUrl":"https://kuala-lumpur.diplo.de/","covers":[],"coversLabel":"All Malaysia"}
+      ],
+      "Japan": [
+        {"city":"Tokyo","type":"Embassy","lat":35.6476,"lng":139.7340,"address":"4-5-10 Minami-Azabu, Minato-ku, Tokyo 106-0047","tel":"+81 3 5791 7700","bookingUrl":"https://japan.diplo.de/","covers":[],"coversLabel":"All Japan (embassy)"},
+        {"city":"Osaka","type":"Consulate General","lat":34.6937,"lng":135.5022,"address":"3F Daibiru Honkan, 2-1-61 Nakanoshima, Osaka 530-0005","tel":"+81 6 6440 5070","bookingUrl":"https://japan.diplo.de/","covers":[],"coversLabel":"Osaka, Kobe, Kyoto + West Japan"}
+      ],
+      "South Korea": [
+        {"city":"Seoul","type":"Embassy","lat":37.5382,"lng":126.9736,"address":"308-5 Dongbinggo-dong, Yongsan-gu, Seoul 04350","tel":"+82 2 748 4114","bookingUrl":"https://seoul.diplo.de/","covers":[],"coversLabel":"All South Korea"}
+      ],
+      "Kenya": [
+        {"city":"Nairobi","type":"Embassy","lat":-1.2800,"lng":36.8170,"address":"Ludwig-Krapf-Strasse, Upper Hill, Nairobi","tel":"+254 20 426 2100","bookingUrl":"https://nairobi.diplo.de/","covers":[],"coversLabel":"All Kenya & East Africa"}
+      ],
+      "Egypt": [
+        {"city":"Cairo","type":"Embassy","lat":30.0622,"lng":31.2219,"address":"8 Hassan Sabri St, Zamalek, Cairo 11211","tel":"+20 2 2728 2000","bookingUrl":"https://kairo.diplo.de/","covers":[],"coversLabel":"All Egypt"}
+      ],
+      "Vietnam": [
+        {"city":"Hanoi","type":"Embassy","lat":21.0283,"lng":105.8343,"address":"29 Tran Phu Street, Ba Dinh, Hanoi","tel":"+84 24 3845 3836","bookingUrl":"https://hanoi.diplo.de/","covers":[],"coversLabel":"All Vietnam"}
+      ],
+      "Thailand": [
+        {"city":"Bangkok","type":"Embassy","lat":13.7257,"lng":100.5425,"address":"9 South Sathorn Rd, Bangkok 10120","tel":"+66 2 287 9000","bookingUrl":"https://bangkok.diplo.de/","covers":[],"coversLabel":"All Thailand"}
+      ],
+      "Morocco": [
+        {"city":"Rabat","type":"Embassy","lat":34.0195,"lng":-6.8428,"address":"7 Zanqat Madnine, Agdal, Rabat","tel":"+212 5 377 3950","bookingUrl":"https://rabat.diplo.de/","covers":[],"coversLabel":"All Morocco"}
+      ]
+    },
+    "Norway": {
+      "United States": [
+        {"city":"New York","type":"Consulate General","lat":40.7484,"lng":-73.9967,"address":"825 Third Ave, New York, NY 10022","tel":"+1 212-421-7333","bookingUrl":"https://www.vfsglobal.com/","covers":["New York","New Jersey","Pennsylvania","Delaware","Maryland","Virginia","West Virginia","Washington D.C.","Massachusetts","Connecticut","Rhode Island","Vermont","New Hampshire","Maine","Ohio","Indiana","Michigan","Wisconsin","Minnesota","Iowa","Missouri","Illinois","North Dakota","South Dakota","Nebraska","Kansas","Kentucky"],"coversLabel":"East & Midwest USA"},
+        {"city":"San Francisco","type":"Consulate General","lat":37.7906,"lng":-122.4128,"address":"20 California St, San Francisco, CA 94111","tel":"+1 415-986-0766","bookingUrl":"https://www.vfsglobal.com/","covers":["California","Oregon","Washington","Idaho","Montana","Wyoming","Alaska","Hawaii","Arizona","Nevada","New Mexico","Colorado","Utah","Texas","Oklahoma","Arkansas","Louisiana","Mississippi","Alabama","Georgia","Florida","South Carolina","North Carolina","Tennessee"],"coversLabel":"West, South & Pacific USA"}
+      ],
+      "India": [
+        {"city":"New Delhi","type":"Embassy","lat":28.5917,"lng":77.1762,"address":"50C Shantipath, Chanakyapuri, New Delhi 110021","tel":"+91 11 4600 4600","bookingUrl":"https://www.vfsglobal.com/","covers":["Delhi","Punjab","Haryana","Himachal Pradesh","Uttarakhand","Rajasthan","Jammu and Kashmir","Ladakh","Chandigarh","Uttar Pradesh"],"coversLabel":"Delhi, Punjab, Haryana + North India"},
+        {"city":"Mumbai","type":"Consulate General","lat":18.9387,"lng":72.8284,"address":"Naman Centre, BKC, Mumbai 400051","tel":"+91 22 2281 4567","bookingUrl":"https://www.vfsglobal.com/","covers":["Maharashtra","Goa","Gujarat","Madhya Pradesh","Chhattisgarh","Karnataka","Andhra Pradesh","Telangana","Tamil Nadu","Kerala","Odisha","West Bengal","Bihar","Jharkhand","Assam","NE States"],"coversLabel":"Mumbai + South/East India"}
+      ],
+      "United Arab Emirates": [
+        {"city":"Abu Dhabi","type":"Embassy","lat":24.4635,"lng":54.3682,"address":"Norwegian Embassy, Abu Dhabi","tel":"+971 2 627 5800","bookingUrl":"https://www.vfsglobal.com/","covers":["Abu Dhabi","Al Ain"],"coversLabel":"Abu Dhabi Emirate"},
+        {"city":"Dubai","type":"Consulate General","lat":25.1908,"lng":55.2786,"address":"Norwegian Consulate General, Dubai","tel":"+971 4 430 9400","bookingUrl":"https://www.vfsglobal.com/","covers":["Dubai","Sharjah","Ajman","Umm Al-Quwain","Ras Al Khaimah","Fujairah"],"coversLabel":"Dubai + Northern Emirates"}
+      ],
+      "United Kingdom": [
+        {"city":"London","type":"Embassy","lat":51.4979,"lng":-0.1619,"address":"25 Belgrave Square, London SW1X 8QD","tel":"+44 20 7591 5500","bookingUrl":"https://www.vfsglobal.com/","covers":["England","Scotland","Wales","Northern Ireland"],"coversLabel":"England, Scotland, Wales, Northern Ireland"}
+      ],
+      "Canada": [
+        {"city":"Ottawa","type":"Embassy","lat":45.4273,"lng":-75.7031,"address":"150 Metcalfe St, Ottawa ON K2P 1P1","tel":"+1 613-238-6571","bookingUrl":"https://www.vfsglobal.com/","covers":["Ontario","Quebec","New Brunswick","Nova Scotia","Prince Edward Island","Newfoundland and Labrador","Manitoba","Saskatchewan"],"coversLabel":"East & Central Canada"},
+        {"city":"Vancouver","type":"Consulate General","lat":49.2827,"lng":-123.1207,"address":"1090 W Georgia St, Vancouver BC V6E 3V7","tel":"+1 604-682-7977","bookingUrl":"https://www.vfsglobal.com/","covers":["British Columbia","Alberta","Yukon","Northwest Territories","Nunavut"],"coversLabel":"BC, Alberta, Territories"}
+      ],
+      "Australia": [
+        {"city":"Canberra","type":"Embassy","lat":-35.3125,"lng":149.1220,"address":"17 Hunter Street, Yarralumla, ACT 2600","tel":"+61 2 6273 3444","bookingUrl":"https://www.vfsglobal.com/","covers":["Australian Capital Territory","New South Wales","Queensland","Northern Territory","Western Australia","South Australia","Tasmania","Victoria"],"coversLabel":"All Australia (embassy)"},
+        {"city":"Sydney","type":"Consulate","lat":-33.8688,"lng":151.2093,"address":"Level 5, 10 Shelley St, Sydney NSW 2000","tel":"+61 2 9241 1380","bookingUrl":"https://www.vfsglobal.com/","covers":["New South Wales","Queensland"],"coversLabel":"NSW, QLD"}
+      ],
+      "China": [
+        {"city":"Beijing","type":"Embassy","lat":39.9542,"lng":116.4478,"address":"1 Sanlitun Dongyi Jie, Chaoyang District, Beijing 100600","tel":"+86 10 8531 6000","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All China (embassy)"}
+      ],
+      "Pakistan": [
+        {"city":"Islamabad","type":"Embassy","lat":33.7032,"lng":73.0578,"address":"Street 19, Diplomatic Enclave, Islamabad","tel":"+92 51 209 3400","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Pakistan"}
+      ],
+      "Bangladesh": [
+        {"city":"Dhaka","type":"Embassy","lat":23.7834,"lng":90.4092,"address":"House 9, Road 111, Gulshan-2, Dhaka 1212","tel":"+880 2 8831803","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Bangladesh"}
+      ],
+      "Saudi Arabia": [
+        {"city":"Riyadh","type":"Embassy","lat":24.6774,"lng":46.6793,"address":"Diplomatic Quarter, Riyadh","tel":"+966 11 488 1904","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Saudi Arabia"}
+      ],
+      "Nigeria": [
+        {"city":"Abuja","type":"Embassy","lat":9.0558,"lng":7.5113,"address":"Plot 1303, IBB Way, Abuja","tel":"+234 9 314 6477","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Nigeria"}
+      ],
+      "South Africa": [
+        {"city":"Pretoria","type":"Embassy","lat":-25.7744,"lng":28.2041,"address":"Olifantsfontein Rd, Menlyn, Pretoria","tel":"+27 12 342 6100","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All South Africa"}
+      ],
+      "Turkey": [
+        {"city":"Ankara","type":"Embassy","lat":39.9078,"lng":32.8525,"address":"Kirmizi Gül Sokak No. 17, Gaziosmanpasa, Ankara","tel":"+90 312 405 7600","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Turkey (embassy)"},
+        {"city":"Istanbul","type":"Consulate General","lat":41.0492,"lng":29.0176,"address":"Postane Mah. Istiklal Cad. No. 374, Beyoglu, Istanbul","tel":"+90 212 334 7700","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"Istanbul + Western Turkey"}
+      ],
+      "Philippines": [
+        {"city":"Manila","type":"Embassy","lat":14.5540,"lng":121.0183,"address":"21st Floor, Petron MegaPlaza, Sen. Gil Puyat Ave, Makati","tel":"+63 2 8887 8500","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Philippines"}
+      ],
+      "Indonesia": [
+        {"city":"Jakarta","type":"Embassy","lat":-6.2145,"lng":106.8093,"address":"Jl. Diponegoro 47, Menteng, Jakarta 10310","tel":"+62 21 3190 0100","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Indonesia"}
+      ],
+      "Malaysia": [
+        {"city":"Kuala Lumpur","type":"Embassy","lat":3.1566,"lng":101.7210,"address":"53 Jalan Utama, Kuala Lumpur 50480","tel":"+60 3 2168 4444","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Malaysia"}
+      ],
+      "Kenya": [
+        {"city":"Nairobi","type":"Embassy","lat":-1.2607,"lng":36.8127,"address":"Riverside Drive, Nairobi","tel":"+254 20 421 5000","bookingUrl":"https://www.vfsglobal.com/","covers":[],"coversLabel":"All Kenya & East Africa"}
+      ]
+    }
+  },
+  "destinations": {
+    "France": {
+      "name": "France",
+      "flag": "🇫🇷",
+      "visaType": "Schengen Type C",
+      "maxStay": "90 days / 180-day period",
+      "processingDays": "15 working days",
+      "fee": "€80 + service fee",
+      "approvalRate": 74,
+      "entryType": "Multiple (recommended)",
+      "summary": "France is the world's most visited country, attracting millions with its iconic culture, world-class cuisine, and architectural heritage. A French Schengen visa allows travel across all 29 Schengen states.",
+      "whyVisit": [
+        "Iconic landmarks — Eiffel Tower, Louvre, Notre Dame",
+        "World-renowned cuisine and wine regions",
+        "Gateway to all 29 Schengen countries",
+        "Rich history, art, and cultural depth",
+        "French Riviera and Mediterranean coastline"
+      ],
+      "places": [
+        {"n":"Paris — Eiffel Tower, Louvre, Notre Dame","t":"3–4 days","tip":"Visit Louvre early morning — queues build by 10am","emoji":"🗼"},
+        {"n":"Versailles Palace & Gardens","t":"1 day","tip":"Book skip-the-line tickets online","emoji":"🏰"},
+        {"n":"French Riviera — Nice, Cannes","t":"2–3 days","tip":"Take the scenic Côte d'Azur coastal train","emoji":"🌊"},
+        {"n":"Bordeaux Wine Region","t":"1–2 days","tip":"Book vineyard tours during harvest (Sep–Oct)","emoji":"🍷"},
+        {"n":"Mont Saint-Michel, Normandy","t":"1 day","tip":"Visit at low tide to walk the causeway","emoji":"🏝️"}
+      ],
+      "nearby": [
+        {"c":"🇩🇪 Germany","v":"Same Schengen visa","d":"~300km from Strasbourg"},
+        {"c":"🇪🇸 Spain","v":"Same Schengen visa","d":"~120km from Bayonne"},
+        {"c":"🇮🇹 Italy","v":"Same Schengen visa","d":"~30km from Nice"},
+        {"c":"🇨🇭 Switzerland","v":"Schengen visa accepted","d":"~60km from Geneva"},
+        {"c":"🇧🇪 Belgium","v":"Same Schengen visa","d":"~280km from Paris"}
+      ],
+      "emergency": {
+        "embassy": "French Embassy Washington DC: +1 202-944-6000",
+        "police": "17 (France) / 112 (EU)",
+        "ambulance": "15 (SAMU) / 112 (EU)",
+        "tourist": "France Tourism: +33 892 68 30 00"
+      },
+      "whyRequired": "France is a founding member of the Schengen Agreement (1985) and operates a uniform short-stay visa policy for third-country nationals. As part of the Schengen Area, France applies the EU Visa Code (Regulation 810/2009), which requires citizens of non-visa-exempt countries to obtain a Schengen Type C visa before arrival. The visa grants access not just to France, but to all 29 Schengen member states — making it one of the most powerful short-stay travel documents in the world.",
+      "mandatoryDocs": [
+        {"n":"Valid Passport","f":"Original + 2 photocopies","v":"Under 10 years, valid 3+ months beyond departure"},
+        {"n":"Schengen Visa Application Form","f":"Printed, signed original","v":"From france-visas.gouv.fr"},
+        {"n":"Passport Photos (35x45mm, ICAO)","f":"2 photos, white background","v":"Within last 6 months"},
+        {"n":"Travel Medical Insurance","f":"Policy document + ID card","v":"Min €30,000, full Schengen zone"},
+        {"n":"Round-Trip Flight Tickets","f":"Printout with flight numbers","v":"Match visa period"},
+        {"n":"Hotel Booking Confirmation","f":"Printout","v":"Full stay — address and phone"},
+        {"n":"Bank Statement (last 3 months)","f":"Original with bank stamp","v":"Min €65/day recommended"}
+      ],
+      "recommendedDocs": [
+        {"n":"Employer NOC / Leave Approval Letter","f":"Original on letterhead","v":"Salary, position, leave dates"},
+        {"n":"Income Tax Returns (last 2 years)","f":"Copy","v":"Self-employed especially"},
+        {"n":"Residence Permit / Green Card","f":"Original + photocopy","v":"For non-citizen residents — mandatory"}
+      ],
+      "optionalDocs": [
+        {"n":"Prior Schengen / US / UK Visa copies","f":"Photocopy","v":"Strengthens profile"},
+        {"n":"Detailed Travel Itinerary","f":"Printout","v":"Day-by-day plan"}
+      ],
+      "finalDocuments": [
+        "Visa Application Form (printed, signed — from france-visas.gouv.fr)",
+        "Passport — Original + 2 photocopies",
+        "Residence Permit (if non-citizen resident)",
+        "TLS/Consulate Appointment Confirmation — printout",
+        "Flight Itinerary — round-trip with dates",
+        "Hotel Reservation — confirmation with address and phone",
+        "Travel Medical Insurance — ID card + Policy (min €30,000)",
+        "Cover Letter — signed, purpose and intent to return",
+        "Daily Itinerary — day-by-day planned activities",
+        "Bank Statements — last 3 months, original with bank stamp",
+        "Employment Letter — salary, leave approval, employer letterhead",
+        "2 Passport-Size Photos — ICAO standard, white background"
+      ],
+      "processSteps": [
+        {"t":"Determine Your Jurisdiction & Consulate","tag":{"cls":"critical","label":"Start Here"},"d":"Apply at the French Consulate with jurisdiction over your place of residence. Use the map below to find your nearest consulate.","subs":["In the USA: New York / Chicago / LA / SF / Houston / Miami / Atlanta / Boston — use state selector","Outside USA: Find your local TLS centre at fr.tlscontact.com"]},
+        {"t":"Complete France Visa Application Form Online","tag":{"cls":"online","label":"france-visas.gouv.fr"},"d":"Go to france-visas.gouv.fr, create an account, and fill the 5-page application form. Save your reference number — needed for TLS.","subs":["Non-citizen residents: Enter your residence permit number in the resident permit field","Select purpose of stay (Tourism/Business)"]},
+        {"t":"Book TLS Appointment","tag":{"cls":"official","label":"TLScontact"},"d":"Go to fr.tlscontact.com, log in, enter your france-visas.gouv.fr reference number, select a slot, and pay the TLS service fee.","subs":["Book 4–6 weeks before your travel date","Peak season (March–Sept): slots fill fast — check immediately"]},
+        {"t":"Gather All Documents (Originals + 2 Copies)","tag":{"cls":"critical","label":"Key Step"},"d":"Collect every mandatory document before the appointment.","subs":["Bank statements must carry an original bank stamp","Photos must be ICAO standard: white background, 35x45mm","Insurance must state minimum €30,000 for the full Schengen zone"]},
+        {"t":"Attend TLS Centre — Submit & Biometrics","tag":{"cls":"biometric","label":"In Person"},"d":"Bring all documents to TLS on appointment date. Fingerprints and photo captured. Pay €80 consulate fee.","subs":["Bring originals — staff will verify and photocopy","Biometrics valid for 59 months"]},
+        {"t":"Track Application & Collect","tag":{"cls":"online","label":"Final Step"},"d":"Track via TLScontact portal. Standard: 15 working days. Collect at TLS or opt for courier delivery.","subs":["Check email for consulate requests","If refused, appeal within 7 days — EU Visa Code Art. 32"]}
+      ],
+      "faqs": [
+        {"q":"Which consulate should I apply at?","a":"Apply at the French Consulate with jurisdiction over your country/city of residence. Use the map in the Apply tab to find the nearest consulate for your specific location."},
+        {"q":"Do I need to fill two forms (france-visas.gouv.fr AND TLS)?","a":"Yes. You must first complete the application form on france-visas.gouv.fr and obtain your reference number, then use that number to book an appointment on TLScontact."},
+        {"q":"Can I visit other Schengen countries on a France visa?","a":"Yes. A French Schengen visa is valid for all 29 Schengen member states — subject to the 90/180 day rule. France must be your main destination."},
+        {"q":"How early should I apply?","a":"Apply 4–6 weeks before travel. Submissions open up to 6 months before travel, but no less than 15 working days before departure."},
+        {"q":"Do visa-exempt nationals need anything?","a":"Visa-exempt nationalities (e.g., USA, UK, Canada, UAE) can enter France without a visa for up to 90 days. ETIAS pre-travel authorisation is upcoming — check etias.eu before travelling."}
+      ],
+      "rejectionReasons": [
+        {"icon":"💰","title":"Insufficient Financial Proof","detail":"Suspicious bank activity or sudden large deposits raise red flags"},
+        {"icon":"🏠","title":"Weak Home Country Ties","detail":"No job, property, or family obligations ensuring return"},
+        {"icon":"🛡️","title":"Inadequate Insurance","detail":"Coverage below €30,000 minimum or not covering the full Schengen zone"},
+        {"icon":"📄","title":"Incomplete Application","detail":"Inconsistent or blank fields on the visa application form"},
+        {"icon":"📋","title":"Undisclosed Prior Refusals","detail":"Past visa rejections or overstays that weren't declared"},
+        {"icon":"💳","title":"Missing Residence Permit","detail":"Non-citizen residents who don't submit their permit face rejection"}
+      ],
+      "approvalTips": [
+        "Maintain consistent bank balance for 3+ months",
+        "Include copies of all prior Schengen, US, or UK visas",
+        "Submit detailed employer letter with salary and approved leave",
+        "Book refundable flights and hotels until visa is confirmed",
+        "Apply at least 4–6 weeks before travel",
+        "Write a signed cover letter explaining purpose and intent to return"
+      ],
+      "postSubmit": [
+        "Keep your TLScontact reference number safe",
+        "Check email regularly — consulate may request additional documents",
+        "Do not make non-refundable bookings until visa is confirmed",
+        "Calculate your 90-day allowance before every Schengen entry",
+        "If refused, right to appeal within 7 days"
+      ],
+      "appointmentBooking": {
+        "portal": "TLScontact",
+        "portalUrl": "https://fr.tlscontact.com/",
+        "note": "TLScontact is the official visa application centre for France in most countries. All appointments must be booked online.",
+        "steps": [
+          {"t":"Go to TLScontact Website","tag":{"cls":"official","label":"Official Portal"},"d":"Visit fr.tlscontact.com — click 'Book an Appointment' and select your country.","subs":["Create a TLS account if you don't have one"]},
+          {"t":"Enter Application Reference","tag":{"cls":"critical","label":"Key Step"},"d":"Enter your france-visas.gouv.fr reference number. This links your online application to the appointment.","subs":["⚠️ This reference comes ONLY from france-visas.gouv.fr — complete that form first"]},
+          {"t":"Select Slot & Pay","tag":{"cls":"fee","label":"Service Fee"},"d":"Choose available slot. Pay TLS service fee online by card.","subs":["Confirmation email sent after payment","Consulate fee €80 paid separately on appointment day"]}
+        ]
+      },
+      "applicationForm": {
+        "portal": "France Visas",
+        "portalUrl": "https://france-visas.gouv.fr/",
+        "note": "Complete the 5-page form at france-visas.gouv.fr before booking TLS.",
+        "steps": [
+          {"t":"Register & Create Application","d":"Visit france-visas.gouv.fr → register → Create new application.","subs":["Save reference number — needed for TLS booking"]},
+          {"t":"Fill Personal Details & Residence","d":"Fill personal details exactly as in passport.","subs":["Purpose of stay: select Tourism or Business"]},
+          {"t":"Submit","tag":{"cls":"critical","label":"Cannot Edit After"},"d":"Review all fields carefully. Once submitted, changes require full deletion and reapplication.","subs":[]}
+        ]
+      },
+      "resources": [
+        {"label":"TLS Appointment Booking","url":"https://fr.tlscontact.com/","type":"official"},
+        {"label":"France Visa Application Form","url":"https://france-visas.gouv.fr/","type":"official"},
+        {"label":"Schengen Travel Insurance","url":"https://www.insubuy.com/schengen-visa-insurance/","type":"insurance"}
+      ]
+    },
+    "Germany": {
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "visaType": "Schengen Type C",
+      "maxStay": "90 days / 180-day period",
+      "processingDays": "15 working days",
+      "fee": "€80 + service fee",
+      "approvalRate": 78,
+      "entryType": "Multiple (recommended)",
+      "summary": "Germany is Europe's largest economy and one of its most visited nations, offering a stunning blend of medieval towns, world-class museums, and engineering excellence. Germany manages its own consulate network globally.",
+      "whyVisit": [
+        "Neuschwanstein Castle and Bavarian Alps",
+        "Berlin — history, culture, and nightlife",
+        "Munich Oktoberfest and beer culture",
+        "The Romantic Road scenic route",
+        "Rhine Valley vineyards and castles"
+      ],
+      "places": [
+        {"n":"Berlin — Brandenburg Gate, Reichstag, Wall","t":"3–4 days","tip":"Book Reichstag dome free visit online in advance","emoji":"🏛️"},
+        {"n":"Munich — Marienplatz, Oktoberfest","t":"2–3 days","tip":"Oktoberfest (Sept–Oct): book hotel 6+ months ahead","emoji":"🍺"},
+        {"n":"Neuschwanstein Castle, Bavaria","t":"1 day","tip":"Buy tickets online — same-day tickets sell out by noon","emoji":"🏰"},
+        {"n":"The Romantic Road — Rothenburg","t":"2 days","tip":"Drive the full route — many towns car-free in centre","emoji":"🛣️"},
+        {"n":"Hamburg — harbour, Speicherstadt","t":"2 days","tip":"UNESCO Speicherstadt is free to walk through","emoji":"⚓"}
+      ],
+      "nearby": [
+        {"c":"🇫🇷 France","v":"Same Schengen visa","d":"~300km from Strasbourg"},
+        {"c":"🇦🇹 Austria","v":"Same Schengen visa","d":"~100km from Munich"},
+        {"c":"🇨🇿 Czech Republic","v":"Same Schengen visa","d":"~100km from Dresden"},
+        {"c":"🇳🇱 Netherlands","v":"Same Schengen visa","d":"~200km from Düsseldorf"},
+        {"c":"🇵🇱 Poland","v":"Same Schengen visa","d":"~50km from Frankfurt (Oder)"}
+      ],
+      "emergency": {
+        "embassy": "German Embassy: see german-missions.com",
+        "police": "110 (Germany) / 112 (EU)",
+        "ambulance": "112 (Germany/EU)",
+        "tourist": "Germany Tourism: +49 69 97 46 40"
+      },
+      "whyRequired": "Germany is a founding member of the Schengen Agreement and applies the EU Visa Code (Regulation 810/2009) uniformly. As Europe's economic hub, Germany attracts millions of visitors annually. Third-country nationals from non-visa-exempt countries must obtain a Schengen visa through the German mission in their country of residence. Germany operates its own consulate network worldwide and processes applications in-house.",
+      "mandatoryDocs": [
+        {"n":"Valid Passport","f":"Original + 2 photocopies","v":"Under 10 years, valid 3+ months beyond departure"},
+        {"n":"Schengen Visa Application Form","f":"Printed, signed original","v":"From German consulate website"},
+        {"n":"Passport Photos (35x45mm, ICAO)","f":"2 photos, biometric standard","v":"Within last 6 months"},
+        {"n":"Travel Medical Insurance","f":"Policy document + ID card","v":"Min €30,000, full Schengen zone"},
+        {"n":"Round-Trip Flight Itinerary","f":"Printout with flight numbers","v":"Match visa application period"},
+        {"n":"Hotel / Accommodation Booking","f":"Printout","v":"Full stay — name, address, phone"},
+        {"n":"Bank Statement (last 3 months)","f":"Original with bank stamp","v":"Sufficient funds for trip"}
+      ],
+      "recommendedDocs": [
+        {"n":"Employer Letter / Leave Approval","f":"Original on letterhead","v":"Salary, position, approved leave dates"},
+        {"n":"Income Tax Returns (last 2 years)","f":"Copy","v":"For self-employed or business owners"},
+        {"n":"Residence Permit","f":"Original + copy","v":"Mandatory for non-citizen residents"}
+      ],
+      "optionalDocs": [
+        {"n":"Prior Schengen Visa copies","f":"Photocopy","v":"Strengthens profile"},
+        {"n":"Invitation Letter","f":"Original + host ID","v":"For visits to friends or family"}
+      ],
+      "finalDocuments": [
+        "Visa Application Form (printed, signed)",
+        "Passport — Original + 2 photocopies",
+        "Residence Permit — if non-citizen resident",
+        "Consulate Appointment Confirmation — printout",
+        "Flight Itinerary — round-trip with dates",
+        "Hotel Confirmation — name, address, phone",
+        "Travel Medical Insurance — ID card + Policy (min €30,000)",
+        "Cover Letter — signed, purpose and intent to return",
+        "Daily Itinerary — day-by-day activities",
+        "Bank Statements — last 3 months, original with stamp",
+        "Employment Letter — salary, leave approval, letterhead",
+        "2 Passport Photos — ICAO biometric standard"
+      ],
+      "processSteps": [
+        {"t":"Find the Nearest German Consulate","tag":{"cls":"critical","label":"Start Here"},"d":"Apply at the German mission in your country of residence. Use the map below to find your consulate.","subs":["USA: 7 consulate cities — use state selector","Outside USA: visit german-missions.com"]},
+        {"t":"Book Appointment Online at German Consulate","tag":{"cls":"official","label":"Direct Booking"},"d":"Visit your German consulate website to book. Each city has its own online appointment system.","subs":["USA: city-specific portals (new-york.diplo.de, chicago.diplo.de, etc.)","⚠️ Appointments often weeks ahead — book immediately"]},
+        {"t":"Download & Fill the Schengen Application Form","tag":{"cls":"critical","label":"33 Fields"},"d":"Download the Schengen visa application form from the German consulate website. Fill all fields in block capitals.","subs":["Enter residence permit details if applicable","Purpose of stay: Tourism or Business visit"]},
+        {"t":"Gather All Documents","tag":{"cls":"critical","label":"Prepare"},"d":"Assemble all mandatory documents. Bank statements must be originals with bank stamp.","subs":["Missing any mandatory document = rejection on the day"]},
+        {"t":"Attend Appointment — Submit & Pay","tag":{"cls":"biometric","label":"In Person"},"d":"Attend with all documents. Pay €80 visa fee. Biometrics (fingerprints + photo) collected.","subs":["Arrive 10 minutes early"]},
+        {"t":"Track Decision & Collect Passport","tag":{"cls":"online","label":"Final Step"},"d":"Processing: 15 working days standard. Passport returned with visa stamp.","subs":["If refused: right to appeal under EU Visa Code Art. 32"]}
+      ],
+      "faqs": [
+        {"q":"Does Germany use VFS Global?","a":"Germany primarily operates through its own consulate network. Some countries use VFS Global for appointment booking — check your local German consulate/embassy website."},
+        {"q":"Which German consulate should I apply at?","a":"Apply at the German consulate with jurisdiction over your place of residence. Use the map in the Apply tab to find the right mission for your location."},
+        {"q":"Can I visit other Schengen countries on a German visa?","a":"Yes. A German Schengen visa is valid for all 29 Schengen member states, subject to the 90/180 day rule. Germany must be your main destination."},
+        {"q":"What financial proof is required?","a":"Show sufficient funds for your entire stay — approximately €65–100 per day. Provide 3 months of bank statements with original bank stamps."},
+        {"q":"How early should I apply?","a":"Apply 4–6 weeks before travel. Applications cannot be submitted more than 6 months before travel or less than 15 working days before departure."}
+      ],
+      "rejectionReasons": [
+        {"icon":"💰","title":"Insufficient Funds","detail":"Bank balance insufficient for the planned duration of stay"},
+        {"icon":"🏠","title":"Weak Ties to Home Country","detail":"No employment, property, or family obligations ensuring return"},
+        {"icon":"🛡️","title":"Inadequate Insurance","detail":"Insurance below €30,000 or not covering all 29 Schengen states"},
+        {"icon":"📄","title":"Incomplete Documents","detail":"Missing mandatory documents or unsigned application form"},
+        {"icon":"📋","title":"Prior Violations","detail":"Overstays or refusals not disclosed in application"},
+        {"icon":"📌","title":"Wrong Consulate","detail":"Applied at incorrect German mission for your place of residence"}
+      ],
+      "approvalTips": [
+        "Submit all documents in neat, organised order",
+        "3+ months of consistent bank statements — no sudden deposits",
+        "Include detailed employer letter with salary and leave approval",
+        "Write a cover letter with clear purpose and intent to return",
+        "Apply with Multiple Entry visa request",
+        "Include copies of all prior Schengen or major country visas"
+      ],
+      "postSubmit": [
+        "Save your appointment reference number",
+        "Monitor email for requests from the German consulate",
+        "Do not purchase non-refundable tickets until visa is in hand",
+        "Your German Schengen visa covers all 29 Schengen states",
+        "Plan dates carefully — the 90/180 day rule applies strictly"
+      ],
+      "appointmentBooking": {
+        "portal": "German Consulate (Direct)",
+        "portalUrl": "https://www.germany.info/us-en",
+        "note": "Germany processes visa applications directly through its consulate network. Each city has its own booking portal.",
+        "steps": [
+          {"t":"Visit Your German Consulate Website","tag":{"cls":"official","label":"Direct Booking"},"d":"Go to the specific consulate portal for your city of residence.","subs":["USA: new-york.diplo.de | chicago.diplo.de | houston.diplo.de | atlanta.diplo.de","Outside USA: german-missions.com to find your local mission"]},
+          {"t":"Register & Book Online Appointment","tag":{"cls":"online","label":"Book Now"},"d":"Create an account and book your slot. Available dates may be weeks ahead — book immediately.","subs":["⚠️ Appointments fill quickly — do not wait"]},
+          {"t":"Attend & Pay","tag":{"cls":"fee","label":"€80 Fee"},"d":"Arrive at appointment with all documents. Pay €80 on the day.","subs":["Check your specific consulate for accepted payment methods"]}
+        ]
+      },
+      "applicationForm": {
+        "portal": "German Consulate",
+        "portalUrl": "https://videx-schengen.de/",
+        "note": "Download the Schengen visa application form from your German consulate website or use the EU standard form.",
+        "steps": [
+          {"t":"Download the Standard Form","d":"Get the Schengen application form from your German consulate or at videx-schengen.de.","subs":["Fill in block capitals in English or German"]},
+          {"t":"Fill Personal & Travel Details","d":"Name, passport, contact, purpose, destination, accommodation, duration.","subs":["Non-citizen residents: always enter your residence permit number and expiry"]},
+          {"t":"Sign & Date","tag":{"cls":"critical","label":"Required"},"d":"Sign on the day of submission. Unsigned forms are rejected.","subs":[]}
+        ]
+      },
+      "resources": [
+        {"label":"German Missions Worldwide","url":"https://www.germany.info/","type":"official"},
+        {"label":"VIDEX Online Application","url":"https://videx-schengen.de/","type":"official"},
+        {"label":"Schengen Travel Insurance","url":"https://www.insubuy.com/schengen-visa-insurance/","type":"insurance"}
+      ]
+    },
+    "Norway": {
+      "name": "Norway",
+      "flag": "🇳🇴",
+      "visaType": "Schengen Type C",
+      "maxStay": "90 days / 180-day period",
+      "processingDays": "15 working days",
+      "fee": "€90 + VFS service fee",
+      "approvalRate": 70,
+      "entryType": "Multiple (recommended)",
+      "summary": "Norway offers breathtaking fjords, the Northern Lights, and UNESCO World Heritage sites. Norway uses a TWO-STEP process: VFS Global for appointment booking AND the UDI portal (forms.udi.no) for the actual visa application — both are mandatory.",
+      "whyVisit": [
+        "Geirangerfjord and Nærøyfjord — UNESCO World Heritage",
+        "Northern Lights in Tromsø (Nov–Feb)",
+        "Lofoten Islands — dramatic Arctic scenery",
+        "Viking history and Oslo museums",
+        "Midnight Sun experience (June–July)"
+      ],
+      "places": [
+        {"n":"Oslo — Vigeland Park, Viking Ship Museum","t":"2 days","tip":"Visit Vigeland Park at sunrise for empty paths","emoji":"🏛️"},
+        {"n":"Bergen & Bryggen Wharf (UNESCO)","t":"2 days","tip":"Take Fløibanen funicular for panoramic fjord views","emoji":"🏔️"},
+        {"n":"Geirangerfjord (UNESCO)","t":"1–2 days","tip":"Best April–October. Cruise is the most scenic option","emoji":"⛵"},
+        {"n":"Tromsø — Northern Lights","t":"2–3 days","tip":"Best November–February on clear nights","emoji":"🌌"},
+        {"n":"Lofoten Islands","t":"3–4 days","tip":"Rent a car — book accommodation ahead in summer","emoji":"🏝️"}
+      ],
+      "nearby": [
+        {"c":"🇸🇪 Sweden","v":"Same Schengen visa","d":"~100km from Oslo"},
+        {"c":"🇩🇰 Denmark","v":"Same Schengen visa","d":"~300km (ferry from Oslo)"},
+        {"c":"🇫🇮 Finland","v":"Same Schengen visa","d":"~400km from Tromsø"},
+        {"c":"🇩🇪 Germany","v":"Same Schengen visa","d":"~1,000km south"}
+      ],
+      "emergency": {
+        "embassy": "Norwegian Embassy: norwaymfa.no",
+        "police": "112 (Norway/EU)",
+        "ambulance": "113 (Norway) / 112 (EU)",
+        "tourist": "Visit Norway: +47 22 00 25 00"
+      },
+      "whyRequired": "Norway joined the Schengen Area in 2001 despite not being an EU member, as part of the Nordic Passport Union's integration. Norway applies the EU Visa Code (Regulation 810/2009) in full. Its process is unique: VFS Global handles appointment booking, while the UDI portal (forms.udi.no) manages the actual visa application and fee payment — both steps are mandatory.",
+      "mandatoryDocs": [
+        {"n":"Valid Passport","f":"Original","v":"Not older than 10 years, valid 3+ months beyond departure"},
+        {"n":"VFS Appointment Confirmation","f":"Printout","v":"From VFS Global portal — Step 1"},
+        {"n":"UDI Visa Application Confirmation","f":"Printout","v":"forms.udi.no — €90 paid — Step 2"},
+        {"n":"Passport Photos (ICAO)","f":"2 photos","v":"Within last 6 months"},
+        {"n":"Travel Medical Insurance","f":"Policy document + ID card","v":"Min €30,000, full Schengen zone"},
+        {"n":"Bank Statements (last 3 months)","f":"Original with bank stamp","v":"Sufficient funds for trip"},
+        {"n":"Round-Trip Flight Itinerary","f":"Printout","v":"Dates match visa application"},
+        {"n":"Hotel/Accommodation Confirmation","f":"Printout","v":"Name, phone WITH country code (+47 for Norway), email, full address"}
+      ],
+      "recommendedDocs": [
+        {"n":"Employment Letter / Leave Approval","f":"Original on letterhead","v":"Company, designation, salary, leave dates"},
+        {"n":"Pay Stubs (last 3 months)","f":"Copy","v":"For employed applicants"},
+        {"n":"Residence Permit","f":"Original + copy","v":"Mandatory for non-citizen residents"}
+      ],
+      "optionalDocs": [
+        {"n":"Prior Schengen Visa copies","f":"Photocopy","v":"Strengthens profile"}
+      ],
+      "finalDocuments": [
+        "VFS Appointment Confirmation — printout",
+        "UDI Application Submission Confirmation — printout",
+        "Passport — Original",
+        "Residence Permit — if non-citizen resident",
+        "Passport Photos (2)",
+        "Travel Medical Insurance — ID card + Policy",
+        "Bank Statements — last 3 months, original with stamp",
+        "Round-Trip Flight Itinerary",
+        "Hotel Confirmation — name, phone WITH +47, email, address",
+        "Employment Letter",
+        "Pay Stubs — last 3 months"
+      ],
+      "processSteps": [
+        {"t":"Determine Your Norwegian Consulate / VFS Centre","tag":{"cls":"critical","label":"Start Here"},"d":"Norway uses VFS Global for appointment booking in most countries. Find your nearest VFS centre at vfsglobal.com.","subs":[]},
+        {"t":"Step 1 of 2 — Book VFS Global Appointment","tag":{"cls":"official","label":"VFS Global"},"d":"Go to vfsglobal.com → Norway → [Your Country] → Short Stay Visa. Book slot and pay VFS service fee.","subs":["⚠️ Appointments ONLINE ONLY","Slots can be weeks away — book immediately"]},
+        {"t":"Step 2 of 2 — Fill UDI Application (forms.udi.no)","tag":{"cls":"online","label":"UDI Portal"},"d":"After booking VFS, go to forms.udi.no. Complete all sections and pay €90 visa fee.","subs":["Non-citizen residents: Select YES for foreign residence → enter permit number","Hotel phone MUST include country code (+47 for Norway)","You CANNOT edit after payment"]},
+        {"t":"Gather All Documents","tag":{"cls":"critical","label":"Prepare"},"d":"Originals + photocopies. Bank statements must have original stamp.","subs":[]},
+        {"t":"Attend VFS Centre — Submit & Biometrics","tag":{"cls":"biometric","label":"In Person"},"d":"Bring all documents including BOTH VFS and UDI confirmation printouts.","subs":["Bring BOTH VFS and UDI confirmations — both are required"]},
+        {"t":"Track & Collect","tag":{"cls":"online","label":"Final Step"},"d":"Track via VFS portal. ~15 working days. Collect in person or via courier.","subs":["Do not make non-refundable bookings until confirmed"]}
+      ],
+      "faqs": [
+        {"q":"Why do I need both VFS and UDI?","a":"VFS Global handles the appointment booking and biometrics. The UDI portal (Norwegian Directorate of Immigration) handles the actual visa application and fee. Both are mandatory and completely separate."},
+        {"q":"What if I forget the country code in the hotel phone?","a":"The hotel phone number in the UDI form must include the full country code (e.g., +47 for Norway). Missing it is a common rejection cause."},
+        {"q":"How do I know which consulate covers my country?","a":"Use the map in the Apply tab — select your country of residence to see the nearest Norwegian diplomatic mission. For most countries, VFS Global handles appointments."},
+        {"q":"What visa fee do I pay and where?","a":"Pay the €90 Norwegian visa fee on the UDI portal (forms.udi.no). The VFS service fee is paid separately on the VFS portal when booking your appointment."}
+      ],
+      "rejectionReasons": [
+        {"icon":"💰","title":"Insufficient Financial Proof","detail":"Inability to demonstrate self-funding for the entire trip"},
+        {"icon":"🏨","title":"Incorrect Hotel Phone","detail":"Missing country code (+47) in hotel phone number in UDI form"},
+        {"icon":"🏠","title":"No Home Country Ties","detail":"No employment, property, or family obligations ensuring return"},
+        {"icon":"📋","title":"Form Inconsistency","detail":"Details in VFS don't match the UDI application form"},
+        {"icon":"🛡️","title":"Inadequate Insurance","detail":"Coverage below €30,000 or missing full Schengen zone statement"},
+        {"icon":"📑","title":"Missing UDI Confirmation","detail":"Attending VFS appointment without UDI submission confirmation"}
+      ],
+      "approvalTips": [
+        "Complete BOTH VFS booking AND UDI application — both fees paid separately",
+        "Hotel phone in UDI must include country code (+47 for Norway)",
+        "3 months of consistent bank statements",
+        "Employment letter with salary, designation, and approved leave",
+        "Always enter residence permit details in UDI form if applicable"
+      ],
+      "postSubmit": [
+        "Save both UDI reference AND VFS booking reference",
+        "Monitor email for requests from the Royal Norwegian Consulate",
+        "Do not make non-refundable bookings until confirmed",
+        "Your Norway Schengen visa is valid across all 29 Schengen states"
+      ],
+      "appointmentBooking": {
+        "portal": "VFS Global",
+        "portalUrl": "https://www.vfsglobal.com/",
+        "note": "IMPORTANT: Norway requires TWO separate steps — VFS for appointment + UDI for application.",
+        "steps": [
+          {"t":"Go to VFS Global — Step 1 of 2","tag":{"cls":"official","label":"VFS Global"},"d":"Visit vfsglobal.com → Select Your Country → Norway → Short Stay Visa.","subs":["⚠️ Appointments only online","Pay VFS service fee online"]},
+          {"t":"Pick Appointment Slot","tag":{"cls":"online","label":"Select Date"},"d":"Calendar shows available slots. Select and confirm.","subs":["Book immediately — slots fill fast"]}
+        ]
+      },
+      "applicationForm": {
+        "portal": "UDI — Norwegian Directorate of Immigration",
+        "portalUrl": "https://forms.udi.no/",
+        "note": "After booking VFS, complete the actual visa application at forms.udi.no. Pay €90 here.",
+        "steps": [
+          {"t":"Log In to UDI and Select Category","d":"Visit forms.udi.no → Want to Apply → Visitor visas → Tourism.","subs":[]},
+          {"t":"Fill All Form Sections","d":"Complete all sections carefully:","subs":["Contact: phone WITH country code, email, address","Meeting point: Hotel name, phone WITH +47, email, full address","Non-citizen residents: YES for foreign residence → permit number"]},
+          {"t":"Pay €90 and Submit","tag":{"cls":"fee","label":"€90 Fee"},"d":"Review all info. Pay €90 on final page. Cannot edit after submission.","subs":["⚠️ Non-refundable — review carefully before submitting"]}
+        ]
+      },
+      "resources": [
+        {"label":"VFS Global — Norway Appointment","url":"https://www.vfsglobal.com/","type":"official"},
+        {"label":"UDI Application Form","url":"https://forms.udi.no/","type":"official"},
+        {"label":"UDI — Norway Immigration","url":"https://www.udi.no/en/","type":"official"},
+        {"label":"Schengen Travel Insurance","url":"https://www.insubuy.com/schengen-visa-insurance/","type":"insurance"}
+      ]
+    }
+  }
+}
